@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #37377e, #ff5945);
+}
+.container {
+  padding: 20px;
+  width: 500px;
+  border: 1px solid #000;
+  border-radius: 12px;
+}
+.container h2 {
+  font-size: 24px;
+  font-weight: bolder;
+  margin: 12px 0;
+  text-align: center;
+}
+.label {
+  position: relative;
+  display: flex;
+  /* gap: 8px; */
+  align-items: center;
+}
+.label button {
+  position: absolute;
+  padding: 8px 12px;
+  border: none;
+  background: #ff5945;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #fff;
+  right: 0;
+  left: auto;
+}
+.label input {
+  width: 100%;
+  padding: 8px 60px 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.label input::placeholder {
+  font-size: 12px;
+}
+
+.label input:focus,
+button:focus {
+  border: 1px solid #ccc;
+  outline: none;
+}
+.check {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 12px 0;
+  padding-left: 36px;
+}
+.task-text{
+  display: inline-block;
+  max-width: 380px;
+  max-height: 30px;
+  overflow-y: scroll;
+  scrollbar-width: none;
+  white-space: normal;
+  word-break: break-word;
+  vertical-align: middle;
+  
+}
+.check.checked .task-text{
+    text-decoration: line-through !important;
+  color: #fff;
+}
+.check::before {
+  position: absolute;
+  content: "";
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-image: url(imgs/unchecked-15.png);
+  background-size: cover;
+  background-position: center;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.check.checked::before {
+  background-image: url(imgs/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L2pvYjc2NS0yMC5wbmc.webp);
+}
+.check button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+img{
+    width: 22px;
+  height: 22px;
+}
